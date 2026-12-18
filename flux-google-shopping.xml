@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:g="http://base.google.com/ns/1.0">
+<channel>
+<title>HypnoTarot® – Cartes connectées d'hypnose</title>
+<link>https://www.hypnotarot.fr/</link>
+<description>Cartes NFC en bois gravé et applications d'hypnose de bien-être, créées par Joffrey Ros.</description>
+<item>
+<g:id>carte-pass-anxiete</g:id>
+<g:title>Carte NFC Pass Anxiété – hypnose et respiration guidée pour apaiser l'anxiété</g:title>
+<g:description>Carte connectée en bois gravé : posez votre téléphone dessus, l'application Pass Anxiété s'ouvre. Audios d'hypnose et de respiration guidée, mode crise, assistante Lia. Code d'activation personnel à usage unique inclus. Créée par Joffrey Ros, hypnothérapeute à Néfiach. Outil de bien-être, ne remplace pas un suivi médical.</g:description>
+<g:link>https://www.hypnotarot.fr/</g:link>
+<g:image_link>https://www.hypnotarot.fr/og-hypnotarot.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>20.00 EUR</g:price>
+<g:condition>new</g:condition>
+<g:brand>HypnoTarot®</g:brand>
+<g:identifier_exists>no</g:identifier_exists>
+<g:shipping><g:country>FR</g:country><g:service>Lettre verte</g:service><g:price>4.00 EUR</g:price></g:shipping>
+</item>
+<item>
+<g:id>carte-etoile-xvii</g:id>
+<g:title>Carte NFC L'Étoile XVII – 5 audios d'hypnose, parcours 7 nuits et guidance tarot</g:title>
+<g:description>Carte connectée en bois gravé de l'arcane XVII : 5 audios d'hypnose, un parcours guidé de 7 nuits et une guidance interactive pour se recentrer. Code d'activation personnel à usage unique inclus. HypnoTarot®, créée par Joffrey Ros, hypnothérapeute à Néfiach.</g:description>
+<g:link>https://www.hypnotarot.fr/</g:link>
+<g:image_link>https://www.hypnotarot.fr/og-hypnotarot.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>20.00 EUR</g:price>
+<g:condition>new</g:condition>
+<g:brand>HypnoTarot®</g:brand>
+<g:identifier_exists>no</g:identifier_exists>
+<g:shipping><g:country>FR</g:country><g:service>Lettre verte</g:service><g:price>4.00 EUR</g:price></g:shipping>
+</item>
+<item>
+<g:id>carte-pass-antitabac</g:id>
+<g:title>Carte NFC Pass Anti-Tabac – hypnose d'accompagnement pour arrêter de fumer</g:title>
+<g:description>Carte connectée en bois gravé : programme audio progressif d'hypnose, bouton SOS pour les envies fortes, sons de recentrage. Soutien au sevrage tabagique, sans culpabilisation. Code d'activation personnel à usage unique inclus. Créée par Joffrey Ros, hypnothérapeute à Néfiach. Ne remplace pas un avis médical.</g:description>
+<g:link>https://www.hypnotarot.fr/</g:link>
+<g:image_link>https://www.hypnotarot.fr/og-hypnotarot.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>20.00 EUR</g:price>
+<g:condition>new</g:condition>
+<g:brand>HypnoTarot®</g:brand>
+<g:identifier_exists>no</g:identifier_exists>
+<g:shipping><g:country>FR</g:country><g:service>Lettre verte</g:service><g:price>4.00 EUR</g:price></g:shipping>
+</item>
+<item>
+<g:id>coffret-duo</g:id>
+<g:title>Coffret Duo HypnoTarot – 2 cartes NFC au choix (Anxiété, Étoile XVII, Anti-Tabac)</g:title>
+<g:description>Deux cartes connectées en bois gravé au choix parmi Pass Anxiété, L'Étoile XVII et Pass Anti-Tabac. Chaque carte ouvre son application dédiée et possède son code d'activation personnel. HypnoTarot®, créées par Joffrey Ros, hypnothérapeute à Néfiach.</g:description>
+<g:link>https://www.hypnotarot.fr/</g:link>
+<g:image_link>https://www.hypnotarot.fr/og-hypnotarot.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>38.00 EUR</g:price>
+<g:condition>new</g:condition>
+<g:brand>HypnoTarot®</g:brand>
+<g:identifier_exists>no</g:identifier_exists>
+<g:shipping><g:country>FR</g:country><g:service>Lettre verte</g:service><g:price>4.00 EUR</g:price></g:shipping>
+</item>
+<item>
+<g:id>coffret-trio</g:id>
+<g:title>Coffret Trio HypnoTarot – les 3 cartes NFC : Anxiété, Étoile XVII et Anti-Tabac</g:title>
+<g:description>La collection complète des cartes connectées HypnoTarot® en bois gravé : Pass Anxiété, L'Étoile XVII et Pass Anti-Tabac, chacune avec son application et son code d'activation personnel. Créées par Joffrey Ros, hypnothérapeute à Néfiach.</g:description>
+<g:link>https://www.hypnotarot.fr/</g:link>
+<g:image_link>https://www.hypnotarot.fr/og-hypnotarot.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>54.00 EUR</g:price>
+<g:condition>new</g:condition>
+<g:brand>HypnoTarot®</g:brand>
+<g:identifier_exists>no</g:identifier_exists>
+<g:shipping><g:country>FR</g:country><g:service>Lettre verte</g:service><g:price>4.00 EUR</g:price></g:shipping>
+</item>
+</channel>
+</rss>
