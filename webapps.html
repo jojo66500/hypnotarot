@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Les applications HypnoTarot® — L'Étoile XVII, Pass Anti-Tabac, Pass Anxiété</title>
+<meta name="description" content="Les trois applications d'hypnose et de bien-être de Joffrey Ros, hypnothérapeute à Néfiach : Pass Anxiété, L'Étoile XVII et Pass Anti-Tabac. Paiement unique 14,90 €, sans abonnement, code livré par e-mail.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HypnoTarot®">
+<meta property="og:title" content="Les applications HypnoTarot® — L'Étoile XVII, Pass Anti-Tabac, Pass Anxiété">
+<meta property="og:description" content="Cartes en bois gravé et applications d'hypnose : L'Étoile XVII, Pass Anti-Tabac, Pass Anxiété. Par Joffrey Ros, hypnothérapeute à Néfiach.">
+<meta property="og:url" content="https://www.hypnotarot.fr/webapps.html">
+<meta property="og:image" content="https://www.hypnotarot.fr/og-hypnotarot.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Jost:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<style>
+:root{
+  --noir:#0a0a0e;
+  --noir-2:#111118;
+  --noir-3:#17171f;
+  --or:#c9a45c;
+  --or-clair:#e2c98d;
+  --argent:#b8bcc6;
+  --ivoire:#ece8de;
+  --gris:#8a8a96;
+  --ligne:rgba(201,164,92,.22);
+  --rayon:14px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  background:var(--noir);
+  color:var(--ivoire);
+  font-family:'Jost',sans-serif;
+  font-weight:300;
+  line-height:1.65;
+  letter-spacing:.01em;
+  overflow-x:hidden;
+}
+::selection{background:var(--or);color:var(--noir)}
+h1,h2,h3,.brand{font-family:'Cinzel',serif;font-weight:500}
+img{max-width:100%}
+a{color:var(--or)}
+
+/* ---------- Boutons ---------- */
+.btn{
+  display:inline-block;padding:16px 38px;border-radius:999px;
+  font-family:'Jost',sans-serif;font-size:.9rem;letter-spacing:.18em;
+  text-transform:uppercase;text-decoration:none;cursor:pointer;
+  transition:all .3s;border:1px solid var(--or);text-align:center;
+}
+.btn-or{background:linear-gradient(135deg,var(--or),var(--or-clair));color:var(--noir);font-weight:500}
+.btn-or:hover{box-shadow:0 0 28px rgba(201,164,92,.35);transform:translateY(-1px)}
+.btn-ghost{background:transparent;color:var(--or)}
+.btn-ghost:hover{background:rgba(201,164,92,.08)}
+
+/* ---------- Hero ---------- */
+.hero{
+  display:flex;flex-direction:column;align-items:center;
+  text-align:center;position:relative;padding:72px 6vw 64px;overflow:hidden;
+}
+.halo{
+  position:absolute;top:38%;left:50%;transform:translate(-50%,-50%);
+  width:min(88vw,720px);height:min(88vw,720px);pointer-events:none;
+}
+.halo span{
+  position:absolute;inset:0;border-radius:50%;
+  border:1px solid rgba(201,164,92,.16);
+  animation:pulse 7s ease-in-out infinite;
+}
+.halo span:nth-child(2){inset:11%;animation-delay:1.1s;border-color:rgba(184,188,198,.13)}
+.halo span:nth-child(3){inset:22%;animation-delay:2.2s}
+.halo span:nth-child(4){inset:33%;animation-delay:3.3s;border-color:rgba(184,188,198,.12)}
+.halo span:nth-child(5){inset:44%;animation-delay:4.4s}
+@keyframes pulse{
+  0%,100%{opacity:.45;transform:scale(1)}
+  50%{opacity:1;transform:scale(1.035)}
+}
+@media (prefers-reduced-motion:reduce){
+  .halo span{animation:none}
+  *{transition:none!important}
+}
+.brand{
+  font-size:clamp(1.7rem,6vw,2.6rem);letter-spacing:.14em;color:var(--or);
+  position:relative;margin-bottom:30px;
+}
+.brand sup{font-size:.38em;color:var(--or-clair);letter-spacing:0}
+.hero h1{
+  font-size:clamp(1.65rem,5.4vw,2.7rem);letter-spacing:.03em;line-height:1.25;
+  max-width:640px;position:relative;
+}
+.hero .tagline{
+  margin-top:18px;font-size:clamp(1rem,2.4vw,1.2rem);
+  color:var(--argent);letter-spacing:.04em;max-width:560px;position:relative;
+}
+.hero .prix-hero{
+  margin-top:16px;color:var(--or);letter-spacing:.18em;text-transform:uppercase;
+  font-size:.85rem;position:relative;
+}
+.hero .visuel-hero{
+  margin-top:44px;width:min(92vw,880px);border-radius:var(--rayon);
+  border:1px solid var(--ligne);position:relative;display:block;
+  box-shadow:0 24px 60px rgba(0,0,0,.55);
+}
+
+/* ---------- Sections ---------- */
+section{padding:72px 6vw;max-width:1180px;margin:0 auto}
+.eyebrow{
+  color:var(--or);font-size:.75rem;letter-spacing:.34em;text-transform:uppercase;
+  margin-bottom:14px;
+}
+h2{font-size:clamp(1.55rem,3.6vw,2.2rem);letter-spacing:.04em;margin-bottom:10px}
+.section-sub{color:var(--gris);max-width:560px;margin-bottom:44px}
+
+/* ---------- Produits ---------- */
+.produit{
+  display:flex;flex-direction:column;gap:34px;align-items:center;
+  background:var(--noir-2);border:1px solid rgba(201,164,92,.14);
+  border-radius:var(--rayon);padding:38px 26px;margin-bottom:44px;
+}
+.produit .photo{flex:none;text-align:center}
+.produit .photo img{
+  width:min(300px,76vw);border-radius:20px;display:block;
+  box-shadow:0 18px 50px rgba(0,0,0,.45);
+}
+.produit .texte{max-width:600px}
+.produit h3{font-size:clamp(1.35rem,3.4vw,1.8rem);letter-spacing:.04em;margin-bottom:12px}
+.produit .accroche{color:var(--argent);margin-bottom:20px}
+.produit ul{list-style:none;margin-bottom:28px}
+.produit li{
+  color:var(--argent);padding-left:26px;position:relative;margin-bottom:10px;
+}
+.produit li::before{
+  content:"✦";position:absolute;left:0;color:var(--or);font-size:.85rem;top:2px;
+}
+.grand-prix{font-family:'Cinzel',serif;font-size:2.6rem;color:var(--ivoire);margin:6px 0 2px}
+.mention{color:var(--or);letter-spacing:.2em;text-transform:uppercase;font-size:.78rem;margin-bottom:24px}
+.produit .btn{width:100%}
+@media (min-width:860px){
+  .produit{flex-direction:row;padding:48px 52px;gap:52px}
+  .produit.inverse{flex-direction:row-reverse}
+  .produit .btn{width:auto}
+}
+
+/* ---------- Étapes ---------- */
+.etapes{display:grid;grid-template-columns:1fr;gap:30px;margin-top:8px}
+@media (min-width:760px){.etapes{grid-template-columns:repeat(3,1fr);gap:38px}}
+.etape{
+  background:var(--noir-2);border:1px solid rgba(201,164,92,.14);
+  border-radius:var(--rayon);padding:28px 24px;
+}
+.etape .num{
+  font-family:'Cinzel',serif;font-size:1.5rem;color:var(--or);
+  width:52px;height:52px;border:1px solid var(--ligne);border-radius:50%;
+  display:flex;align-items:center;justify-content:center;margin-bottom:16px;
+}
+.etape h3{font-size:1.02rem;letter-spacing:.06em;margin-bottom:8px}
+.etape p{color:var(--gris);font-size:.93rem}
+
+/* ---------- Bandeau (cadeau / confiance) ---------- */
+.bandeau{
+  background:var(--noir-2);border:1px solid rgba(201,164,92,.14);
+  border-radius:var(--rayon);padding:38px 28px;text-align:center;
+}
+.bandeau p{color:var(--argent);max-width:640px;margin:0 auto}
+.bandeau .btn{margin-top:26px}
+
+/* ---------- FAQ ---------- */
+.faq{max-width:760px}
+.faq h3{font-size:1rem;letter-spacing:.06em;color:var(--or-clair);margin:26px 0 6px}
+.faq p{color:var(--gris);font-size:.92rem}
+
+/* ---------- Pied de page ---------- */
+footer{
+  border-top:1px solid rgba(201,164,92,.12);
+  padding:52px 6vw 38px;text-align:center;background:var(--noir-2);
+}
+footer .brand-foot{
+  font-family:'Cinzel',serif;font-size:1.25rem;letter-spacing:.12em;color:var(--or);
+  margin-bottom:16px;
+}
+footer .brand-foot sup{font-size:.42em;color:var(--or-clair)}
+footer p{color:var(--argent);font-size:.92rem;margin-bottom:6px}
+footer a{color:var(--or);text-decoration:none}
+footer a:hover{text-decoration:underline}
+footer .legal{color:#5a5a66;font-size:.78rem;margin-top:22px;line-height:1.9}
+</style>
+</head>
+<body>
+
+<!-- ================= HERO ================= -->
+<div class="hero">
+  <div class="halo" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+  <div class="brand">HypnoTarot<sup>®</sup></div>
+  <h1>Mes trois cartes, maintenant sur votre téléphone</h1>
+  <p class="tagline">Des applications d'hypnose et de bien-être conçues par Joffrey Ros, hypnothérapeute à Néfiach — le même contenu que mes cartes NFC, sans l'objet, directement sur votre téléphone.</p>
+  <p class="prix-hero">Paiement unique 14,90&nbsp;€ · Sans abonnement · Sans compte à créer</p>
+  <img class="visuel-hero" src="og-hypnotarot.jpg" alt="Les trois applications HypnoTarot® sur des téléphones tenus en main : L'Étoile XVII, Pass Anti-Tabac et Pass Anxiété" width="1200" height="630">
+</div>
+
+<!-- ================= PRODUITS ================= -->
+<section>
+  <p class="eyebrow">Les applications</p>
+  <h2>Trois compagnons de poche</h2>
+  <p class="section-sub">Chaque application s'ouvre dans le navigateur de votre téléphone et s'ajoute à votre écran d'accueil, comme une application classique. Un paiement unique : elle est à vous aussi longtemps que vous le souhaitez.</p>
+
+  <!-- Pass Anxiété -->
+  <article class="produit">
+    <div class="photo">
+      <img src="visuel-anxiete-webapp.webp" alt="L'application Pass Anxiété affichée sur un téléphone tenu en main" loading="lazy">
+    </div>
+    <div class="texte">
+      <h3>Pass Anxiété</h3>
+      <p class="accroche">Un accompagnement au quotidien pour traverser les moments d'anxiété et pratiquer entre deux rendez-vous : 10 audios intégrés, entièrement en français.</p>
+      <ul>
+        <li><strong>Mode Crise</strong> : respiration d'urgence 4-7-8, scan corporel d'urgence et accès rapide aux numéros d'urgence, pour les moments où tout déborde.</li>
+        <li><strong>Respirations guidées et audios</strong> : cohérence cardiaque, respiration anti-panique, méditations et hypnose guidée, à écouter dès que le besoin s'en fait sentir.</li>
+        <li><strong>Lia, l'assistante intégrée</strong> : décrivez ce que vous ressentez, elle vous oriente vers le module le plus adapté — journal et suivi de votre humeur au fil des jours.</li>
+      </ul>
+      <p class="mention">Paiement unique</p>
+      <div class="grand-prix">14,90&nbsp;€</div>
+      <p class="mention">Sans abonnement · Code livré par e-mail sous 24 h ouvrées</p>
+      <a class="btn btn-or" href="https://buy.stripe.com/aFa14m0A4gwdghGdb90sU04">Acheter le Pass Anxiété</a>
+    </div>
+  </article>
+
+  <!-- L'Étoile XVII -->
+  <article class="produit inverse">
+    <div class="photo">
+      <img src="visuel-etoile-webapp.webp" alt="L'application L'Étoile XVII affichée sur un téléphone tenu en main" loading="lazy">
+    </div>
+    <div class="texte">
+      <h3>L'Étoile XVII</h3>
+      <p class="accroche">La carte de l'Espérance et de l'Harmonie céleste, en application : un rituel du soir pour se recentrer, guidé par la voix du cabinet.</p>
+      <ul>
+        <li><strong>5 audios d'écoute</strong> : hypnose et méditation guidées, dont un audio du matin et un audio du sommeil, à écouter à votre rythme.</li>
+        <li><strong>Parcours « 7 nuits sous l'Étoile »</strong> : une semaine d'écoutes et de réflexions pour installer un rendez-vous apaisé avec vous-même.</li>
+        <li><strong>Guidance interactive</strong> : choisissez une intention — Espoir, Apaisement, Confiance — et tirez le message qui l'accompagne.</li>
+      </ul>
+      <p class="mention">Paiement unique</p>
+      <div class="grand-prix">14,90&nbsp;€</div>
+      <p class="mention">Sans abonnement · Code livré par e-mail sous 24 h ouvrées</p>
+      <a class="btn btn-or" href="https://buy.stripe.com/eVq5kCdmQ7ZHe9yfjh0sU05">Acheter L'Étoile XVII</a>
+    </div>
+  </article>
+
+  <!-- Pass Anti-Tabac -->
+  <article class="produit">
+    <div class="photo">
+      <img src="visuel-antitabac-webapp.webp" alt="L'application Pass Anti-Tabac affichée sur un téléphone tenu en main" loading="lazy">
+    </div>
+    <div class="texte">
+      <h3>Pass Anti-Tabac</h3>
+      <p class="accroche">Un protocole d'hypnose thérapeutique pour accompagner votre décision d'arrêter de fumer, jour après jour, à portée de main.</p>
+      <ul>
+        <li><strong>Une séance d'hypnose ciblée</strong> pour renforcer votre décision, à réécouter à chaque étape de votre parcours vers la liberté.</li>
+        <li><strong>Des exercices d'accompagnement</strong> et un suivi de vos jours sans tabac, des cigarettes évitées et des économies réalisées.</li>
+        <li><strong>Un bouton SOS</strong> en cas d'envie : un appui immédiat, au moment précis où la tentation se présente.</li>
+      </ul>
+      <p class="mention">Paiement unique</p>
+      <div class="grand-prix">14,90&nbsp;€</div>
+      <p class="mention">Sans abonnement · Code livré par e-mail sous 24 h ouvrées</p>
+      <a class="btn btn-or" href="https://buy.stripe.com/3cI4gy3Mg93L4yYdb90sU06">Acheter le Pass Anti-Tabac</a>
+    </div>
+  </article>
+</section>
+
+<!-- ================= COMMENT ÇA MARCHE ================= -->
+<section>
+  <p class="eyebrow">Simple et rapide</p>
+  <h2>Comment ça marche</h2>
+  <p class="section-sub">Aucune installation, aucun compte à créer : tout se fait par e-mail et dans le navigateur de votre téléphone.</p>
+  <div class="etapes">
+    <div class="etape">
+      <div class="num">1</div>
+      <h3>Vous payez en ligne</h3>
+      <p>Vous payez par carte bancaire, sur la page de paiement sécurisée Stripe. Paiement unique de 14,90&nbsp;€, sans abonnement.</p>
+    </div>
+    <div class="etape">
+      <div class="num">2</div>
+      <h3>Vous recevez votre code</h3>
+      <p>Votre lien d'accès et votre code d'activation personnel vous sont envoyés par e-mail, sous 24 h ouvrées. Pensez à vérifier vos courriers indésirables.</p>
+    </div>
+    <div class="etape">
+      <div class="num">3</div>
+      <h3>Vous activez l'application</h3>
+      <p>Ouvrez le lien, entrez votre code : l'application est active sur votre téléphone. Ajoutez-la à votre écran d'accueil pour l'avoir toujours sous la main.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CADEAU ================= -->
+<section>
+  <div class="bandeau">
+    <p class="eyebrow">À offrir</p>
+    <h2>Un cadeau qui arrive par e-mail</h2>
+    <p>La version numérique est livrée par e-mail : elle peut donc s'offrir à la dernière minute, même à distance. Commandez, puis transférez simplement le lien et le code à la personne de votre choix — tant que le code n'a pas été activé, c'est elle qui en profitera.</p>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section>
+  <p class="eyebrow">Questions fréquentes</p>
+  <h2>Avant de commander</h2>
+  <div class="faq">
+    <h3>Je change de téléphone : vais-je perdre mon application ?</h3>
+    <p>Non. Votre code est personnel et ne s'active qu'une seule fois, pour protéger votre achat. Si vous changez de téléphone, écrivez à <a href="mailto:contact@hypnosejoffrey.fr">contact@hypnosejoffrey.fr</a> depuis l'adresse e-mail utilisée lors de l'achat : après vérification de votre commande, un nouveau code d'activation vous sera envoyé gratuitement.</p>
+    <h3>J'ai perdu mon code, que faire ?</h3>
+    <p>Écrivez à <a href="mailto:contact@hypnosejoffrey.fr">contact@hypnosejoffrey.fr</a> depuis l'adresse e-mail utilisée lors de l'achat : après vérification de votre commande, votre code vous sera renvoyé — ou un nouveau code vous sera délivré gratuitement si l'ancien a déjà été activé.</p>
+    <h3>Faut-il installer quelque chose ?</h3>
+    <p>Non. Chaque application est une application web : elle s'ouvre dans le navigateur de votre téléphone, sans téléchargement ni compte à créer. Vous pouvez l'ajouter à votre écran d'accueil pour y accéder comme une application classique.</p>
+    <h3>Puis-je être remboursé ?</h3>
+    <p>Si votre code n'a jamais été activé, vous pouvez demander un remboursement intégral sous 14 jours après l'achat, par simple e-mail. Une fois le code activé, le remboursement n'est plus possible — sauf si un dysfonctionnement technique vous empêche d'utiliser l'application et qu'il n'a pas pu être résolu sous 7 jours. Le détail figure dans les <a href="legales.html">conditions générales de vente</a>.</p>
+  </div>
+</section>
+
+<!-- ================= CONFIANCE ================= -->
+<section>
+  <div class="bandeau">
+    <p class="eyebrow">En toute confiance</p>
+    <h2>Conçu par un hypnothérapeute</h2>
+    <p>Ces applications ont été conçues par Joffrey Ros, hypnothérapeute à Néfiach (Pyrénées-Orientales) — hypnose ericksonienne, EMDR, TCC. Ce sont des outils d'accompagnement et de bien-être : ils complètent un suivi, entre deux rendez-vous, mais ne remplacent ni un avis médical, ni un suivi médical ou psychologique.</p>
+    <a class="btn btn-ghost" href="index.html">Découvrir la boutique complète</a>
+  </div>
+</section>
+
+<!-- ================= PIED DE PAGE ================= -->
+<footer>
+  <div class="brand-foot">HypnoTarot<sup>®</sup></div>
+  <p>Joffrey Ros, entrepreneur individuel, hypnothérapeute — 3 rue de Verdun, 66170 Néfiach</p>
+  <p>SIRET 978 278 216 00012 — <a href="mailto:contact@hypnosejoffrey.fr">contact@hypnosejoffrey.fr</a></p>
+  <p class="legal"><a href="legales.html">Mentions légales &amp; CGV</a> · Paiement sécurisé par Stripe · Versions numériques livrées par e-mail sous 24 h ouvrées</p>
+</footer>
+
+</body>
+</html>
